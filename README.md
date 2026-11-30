@@ -156,15 +156,15 @@ TRENDING TOPICS (Last 24 Hours)
 
 <!-- DIGEST_START -->
 
-**Week of 2026-11-23** | 200 papers scanned
+**Week of 2026-11-30** | 150 papers scanned
 
-1. [Coda-DaVinci: Reimagining Video Generation with Code2Video](https://arxiv.org/abs/2611.26595v1)
-2. [Cost-Aware Agentic Feature Optimization System for Fleet-Scale Ranking Models](https://arxiv.org/abs/2611.26531v1)
-3. [GameRealm: Grounding Visual Learning in Interactive Games](https://arxiv.org/abs/2611.23140v1)
-4. [Dynamic Task Allocation with Dialogue](https://arxiv.org/abs/2611.23119v1)
-5. [Kaer: Security-Aware Replanning for Multi-Agent Systems](https://arxiv.org/abs/2611.24839v1)
+1. [Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance](https://arxiv.org/abs/2611.33098v1)
+2. [Tracking Any Point with Agentic Visual Reasoning](https://arxiv.org/abs/2611.34943v1)
+3. [Lyris: Layout-Guided Long Video Generation with Persistent 3D Memory](https://arxiv.org/abs/2611.31239v1)
+4. [Let Vision-Language Models Generate Images through Their Representations](https://arxiv.org/abs/2611.31237v1)
+5. [TowerBridge: Bridging the Dual-Encoder Modality Gap via Weight-Space Programming](https://arxiv.org/abs/2611.31233v1)
 
-**[View full digest and archives](archive/week-2026-11-23.md)**
+**[View full digest and archives](archive/week-2026-11-30.md)**
 
 <!-- DIGEST_END -->
 
