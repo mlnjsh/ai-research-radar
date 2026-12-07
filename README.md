@@ -155,15 +155,15 @@ TRENDING TOPICS (Last 24 Hours)
 
 <!-- DIGEST_START -->
 
-**Week of 2026-11-30** | 150 papers scanned
+**Week of 2026-12-07** | 150 papers scanned
 
-1. [Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance](https://arxiv.org/abs/2611.33098v1)
-2. [Tracking Any Point with Agentic Visual Reasoning](https://arxiv.org/abs/2611.34943v1)
-3. [Lyris: Layout-Guided Long Video Generation with Persistent 3D Memory](https://arxiv.org/abs/2611.31239v1)
-4. [Let Vision-Language Models Generate Images through Their Representations](https://arxiv.org/abs/2611.31237v1)
-5. [TowerBridge: Bridging the Dual-Encoder Modality Gap via Weight-Space Programming](https://arxiv.org/abs/2611.31233v1)
+1. [Vision in the Era of Agents: Toward Recursive Self-Improvement](https://arxiv.org/abs/2611.41879v1)
+2. [FormalGen: Agentic formalization and verification of physical mechanisms for compositional design](https://arxiv.org/abs/2611.41809v1)
+3. [FireAnt: Efficient on-device agentic phone control](https://arxiv.org/abs/2612.06285v1)
+4. [QAPT: Question-Aware Path Tracing for Vision-Language Models](https://arxiv.org/abs/2612.06237v1)
+5. [Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation](https://arxiv.org/abs/2611.41909v1)
 
-**[View full digest and archives](archive/week-2026-11-30.md)**
+**[View full digest and archives](archive/week-2026-12-07.md)**
 
 <!-- DIGEST_END -->
 
