@@ -311,7 +311,7 @@ ai-research-radar/
 <!-- STATS_START -->
 
 ```
-Papers Scanned:     15391
+Papers Scanned:     15441
 Categories:         6
 Unique Authors:     248
 Trending Topics:    3
