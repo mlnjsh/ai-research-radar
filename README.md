@@ -55,78 +55,76 @@ No manual curation needed. GitHub Actions fetches, summarizes, and categorizes n
 
 | # | Paper | Authors | Category | Date |
 |:-:|:------|:--------|:--------:|:----:|
-| 1 | [LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning](https://arxiv.org/abs/2612.40732v1) | Sihai Liu, Jiangliu Wang | cs.LG | 2026-12-24 |
-| 2 | [TorchSpec: A Framework for Disaggregated Speculative Decode Training](https://arxiv.org/abs/2612.40677v1) | Yubo Wang, Yinghui Liu, Qingyang Wu et al. | cs.DC | 2026-12-24 |
-| 3 | [Manushya-7B: Full-Duplex Spoken Dialogue in Hindi](https://arxiv.org/abs/2612.40799v1) | Indrayudh Mandal, Vandan Raval, Mayank Singh | cs.AI | 2026-12-24 |
-| 4 | [PC-LeanQR: Partially Collapsed Lean Gibbs Sampling for High-Dimensional Quantile Regression](https://arxiv.org/abs/2612.40790v1) | Jiahao Wu, Shanshan Qin, Archer Gong Zhang | stat.ME | 2026-12-24 |
-| 5 | [Distribution-Aware Feature Response Explanations](https://arxiv.org/abs/2612.40779v1) | Javier Paris-Uhryn, Gonzalo Martínez-Muñoz, Carlos M. Alaíz | cs.LG | 2026-12-24 |
-| 6 | [A Tropical Linear Approximation Framework and the Tropical Inversion Problem](https://arxiv.org/abs/2612.40768v1) | Ioannis Kordonis, Petros Maragos | math.OC | 2026-12-24 |
-| 7 | [MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization](https://arxiv.org/abs/2612.40738v1) | Lin Zhao, Haoyang Li, Hang Yang et al. | cs.LG | 2026-12-24 |
-| 8 | [Does Sparse Attention Fail the Heads That Copy?](https://arxiv.org/abs/2612.40731v1) | Rivujit Das, Srirupa Datta | cs.LG | 2026-12-24 |
-| 9 | [Group Advantage-Invariance Policy Optimization](https://arxiv.org/abs/2612.40728v1) | Hao Li, Tianliang Lv, Xinran He et al. | cs.LG | 2026-12-24 |
-| 10 | [Which gates matter? An empirical study of post-detection alert filtering for low-count business metrics](https://arxiv.org/abs/2612.40700v1) | Muhammad Awais Akram, Muhammad Sufiyan Aasim | cs.LG | 2026-12-24 |
+| 1 | [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](https://arxiv.org/abs/2612.41432v1) | Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker et al. | cs.LG | 2026-12-24 |
+| 2 | [Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning](https://arxiv.org/abs/2612.41298v1) | Jiaqi Wen, Xi Chen, Laixi Shi et al. | cs.LG | 2026-12-24 |
+| 3 | [Learning to Trade Efficiently with Financial World Models](https://arxiv.org/abs/2612.41421v1) | Humzah Merchant, Bradford Levy, Randall Balestriero | cs.LG | 2026-12-24 |
+| 4 | [Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent](https://arxiv.org/abs/2612.41420v1) | Filippo de Feo | math.OC | 2026-12-24 |
+| 5 | [Distance based feature selection for microRNA-cancer classification](https://arxiv.org/abs/2612.41404v1) | Aljosa Marjanovic, Annika Betken, Catharina Gerarda Maria Groothuis-Oudshoorn et al. | stat.ML | 2026-12-24 |
+| 6 | [Improved Analysis of Stein Variational Gradient Descent](https://arxiv.org/abs/2612.41400v1) | Zijian Liu, Soumyadip Ghosh, Yingdong Lu et al. | cs.LG | 2026-12-24 |
+| 7 | [CoreCalc: A Core Sequent Calculus Tool](https://arxiv.org/abs/2612.41391v1) | Jørgen Villadsen | cs.LO | 2026-12-24 |
+| 8 | [CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps](https://arxiv.org/abs/2612.41338v1) | Mingzhi Zhang, Weijian Luo, Tianyang Hu et al. | cs.LG | 2026-12-24 |
+| 9 | [NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale](https://arxiv.org/abs/2612.41334v1) | Xinyuan Xie, Zheng Yu, Ruijie Zhang et al. | cs.AI | 2026-12-24 |
+| 10 | [A Progressively Compensated Linear Indexer for Sparse Attention](https://arxiv.org/abs/2612.41318v1) | Gramsci Li, Heng Xu, Lele Yang et al. | cs.AI | 2026-12-24 |
+| 11 | [cinnamon: A Python Library for Declaring, Checking, and Reusing Configuration Spaces in Machine Learning](https://arxiv.org/abs/2612.41309v1) | Federico Ruggeri | cs.LG | 2026-12-24 |
 
 ### 📐 Topological Data Analysis
 
 | # | Paper | Authors | Category | Date |
 |:-:|:------|:--------|:--------:|:----:|
-| 1 | [Landweber Exactness of the Buchstaber-Krichever Formal Group Law](https://arxiv.org/abs/2612.40775v1) | Malkhaz Bakuradze | math.AT | 2026-12-24 |
-| 2 | [Secondary Relative Self-Closeness Numbers of Maps and Their Realization in Fibrations and Cofibrations](https://arxiv.org/abs/2612.40680v1) | Yang Bai, Xiugui Liu, Chaoshun Yang | math.AT | 2026-12-24 |
-| 3 | [Relative Homology Self-Closeness Numbers and Compatibility in Cofibration Sequences](https://arxiv.org/abs/2612.40675v1) | Yang Bai, Xiugui Liu, Chaoshun Yang | math.AT | 2026-12-24 |
+| 1 | *No new papers in this category* | --- | --- | --- |
 
 ### 🤖 LLMs & Agents
 
 | # | Paper | Authors | Category | Date |
 |:-:|:------|:--------|:--------:|:----:|
-| 1 | [Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS](https://arxiv.org/abs/2612.40654v1) | Jyoti Leeka | cs.DB | 2026-12-24 |
-| 2 | [ORIGIN-0: Embracing Action-Centric Physical AI Pretraining](https://arxiv.org/abs/2612.40796v1) | Zikang Zhou, Chantong Wang, Hongxin Chen et al. | cs.AI | 2026-12-24 |
-| 3 | [Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents](https://arxiv.org/abs/2612.40764v1) | Chethana Prasad Kabgere, Srinath Srinivasa | cs.CY | 2026-12-24 |
-| 4 | [A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution](https://arxiv.org/abs/2612.40763v1) | Han Ding, Jianing Hao, Yuanjian Xu et al. | cs.AI | 2026-12-24 |
-| 5 | [Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices](https://arxiv.org/abs/2612.40754v1) | Sneha Deshmukh | cs.CL | 2026-12-24 |
-| 6 | [What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast](https://arxiv.org/abs/2612.40749v1) | Yongkang Yang, Zhezheng Hao, Jiarui Yu et al. | cs.AI | 2026-12-24 |
-| 7 | [Authorization-Preserving Context for AI Agents](https://arxiv.org/abs/2612.40743v1) | Genliang Zhu, Chu Wang | cs.AI | 2026-12-24 |
-| 8 | [DeRTL: Decoupling Design Reasoning from Implementation for Agentic RTL Generation](https://arxiv.org/abs/2612.40697v1) | Yan Tan, Xiangchen Meng, Zijun Jiang et al. | cs.AR | 2026-12-24 |
-| 9 | [QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models](https://arxiv.org/abs/2612.40649v1) | Ziyang Dou, Ao Liu, Linjing Li et al. | cs.CR | 2026-12-24 |
-| 10 | [Text-to-SQL, Chain-of-Thought, graph-based reasoning, semantic parsing](https://arxiv.org/abs/2612.40646v1) | Tianyu Cheng, Qun Chen | cs.AI | 2026-12-24 |
-| 11 | [Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs](https://arxiv.org/abs/2612.40806v1) | Guilong Li, Qionghua Liao, Yihong Tang et al. | cs.AI | 2026-12-24 |
-| 12 | [All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation](https://arxiv.org/abs/2612.40769v1) | Yiwu Qiu | cs.AI | 2026-12-24 |
-| 13 | [Ideomimicry: Language Models Adopt the Political Stance of What They Read and Whom They Talk To](https://arxiv.org/abs/2612.40735v1) | Adib Sakhawat, Syed Rifat Raiyan | cs.CL | 2026-12-24 |
-| 14 | [Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked](https://arxiv.org/abs/2612.40708v1) | Yu Wang, Xiaofei Zhou, Han Yan et al. | cs.MA | 2026-12-24 |
-| 15 | [BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests](https://arxiv.org/abs/2612.40707v1) | Yixuan Tang, Yi Yang | cs.CL | 2026-12-24 |
+| 1 | [Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](https://arxiv.org/abs/2612.41435v1) | Guanlin Mo, Kangke Cheng, Hu Ding | cs.AI | 2026-12-24 |
+| 2 | [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://arxiv.org/abs/2612.41368v1) | Yingxin Li, Mingqiao Liu, Kaiyu Jiang et al. | cs.AI | 2026-12-24 |
+| 3 | [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437v1) | Zhexuan Xu, Yuchen Yan, Zuojun Li et al. | cs.RO | 2026-12-24 |
+| 4 | [DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support](https://arxiv.org/abs/2612.41344v1) | Tyler Morris, Carter Whitworth, Jennifer Martindale-Adams et al. | cs.CL | 2026-12-24 |
+| 5 | [CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332v1) | Yuchi Wang, Xinyu Fang, Rongyao Fang et al. | cs.CL | 2026-12-24 |
+| 6 | [Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers](https://arxiv.org/abs/2612.41316v1) | Hossein Sholehrasa, Xuan Xu, Shahzad Raza et al. | q-bio.QM | 2026-12-24 |
+| 7 | [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450v1) | Yuxuan Zhang, Haoxiang Cao, Weicheng Gu et al. | cs.CL | 2026-12-24 |
+| 8 | [Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots](https://arxiv.org/abs/2612.41439v1) | Jonguk Cheon, Jeonghwa Heo, Seokjin Park et al. | cs.RO | 2026-12-24 |
+| 9 | [Auditing LLM-as-a-Judge Biases in Decision Models](https://arxiv.org/abs/2612.41429v1) | Wanqiong Deng, Zixiang Xu, Yue Zhao | cs.CL | 2026-12-24 |
+| 10 | [At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases](https://arxiv.org/abs/2612.41423v1) | Mika Littor, Aakanksha Naik, Eric Horvitz et al. | cs.CL | 2026-12-24 |
+| 11 | [Finite Groups have no Nontrivial Periodic Automorphism Towers](https://arxiv.org/abs/2612.41408v1) | Hazel Mak | math.GR | 2026-12-24 |
+| 12 | [Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](https://arxiv.org/abs/2612.41406v1) | Mehmet Iscan | cs.AI | 2026-12-24 |
+| 13 | [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](https://arxiv.org/abs/2612.41397v1) | Muchan Deng, Xiaoyu Zhang, Shuai Wang et al. | cs.CR | 2026-12-24 |
+| 14 | [Waterproof River: An AI Tutor for Waterproof](https://arxiv.org/abs/2612.41392v1) | Dick Arends, Pim Otte, Mikołaj Pujanek et al. | cs.AI | 2026-12-24 |
+| 15 | [eCREAM-medCorpus-v1.1, a freely accessible dataset of 9.3 million clinical notes from emergency departments of five Italian hospitals](https://arxiv.org/abs/2612.41323v1) | Pietro Ferrazzi, Martina Calderaro, Pedro Gabriel Campana et al. | cs.CL | 2026-12-24 |
 
 ### ⚙️ Optimization & Engineering
 
 | # | Paper | Authors | Category | Date |
 |:-:|:------|:--------|:--------:|:----:|
-| 1 | *No new papers in this category* | --- | --- | --- |
+| 1 | [MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution](https://arxiv.org/abs/2612.41428v1) | Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi | cs.AI | 2026-12-24 |
+| 2 | [Fisher-Informed Neural Operators for PDE-Constrained Inversion](https://arxiv.org/abs/2612.41307v1) | Jeongjin Park, Grant Bruer, Huseyin Tuna Erdinc et al. | cs.AI | 2026-12-24 |
 
 ### 🔍 Retrieval & RAG
 
 | # | Paper | Authors | Category | Date |
 |:-:|:------|:--------|:--------:|:----:|
-| 1 | [Experimental design and scoring shape model rankings across biological AI benchmarks](https://arxiv.org/abs/2612.40659v1) | Tian Cai, Gangxuan Zhou, Zhong-Qi Fan et al. | cs.AI | 2026-12-24 |
-| 2 | [A Comparison of Human and AI-Generated Formalisations of Hochster's Theorem](https://arxiv.org/abs/2612.40714v1) | Archibald Browne, Fangming Li, Cristopher Salvi | cs.AI | 2026-12-24 |
-| 3 | [The Scalpel Edit: Targeted Weight Editing for LLM Rankers in Tencent Yuanbao Search](https://arxiv.org/abs/2612.40698v1) | Ganglin Bao, Dezhi Ye, Jiahao Cao et al. | cs.IR | 2026-12-24 |
+| 1 | [A Polynomial-Time Proportional and Committee-Monotone Rule for Ranked Ballots with Ties and General Constraints](https://arxiv.org/abs/2612.41297v1) | Stanisław Kaźmierowski, Grzegorz Kwacz, Georgios Papasotiropoulos et al. | cs.GT | 2026-12-24 |
 
 ### 👁️ Computer Vision
 
 | # | Paper | Authors | Category | Date |
 |:-:|:------|:--------|:--------:|:----:|
-| 1 | [PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence](https://arxiv.org/abs/2612.40773v1) | Meh Jabeen, Kinza Sardar, Daniyal Sabir et al. | cs.CV | 2026-12-24 |
-| 2 | [When Object Replacement Fails: Imaging-Aware Reference Editing for X-ray Security Images](https://arxiv.org/abs/2612.40782v1) | Naixin Zhang, Dongliang Chang, Yuqi Yang et al. | cs.CV | 2026-12-24 |
-| 3 | [Calibrated Refusal Optimization for Multimodal Tool-Use Agents](https://arxiv.org/abs/2612.40753v1) | Hyemin Boo, Yeongeun Byeon, Jiyoung Lee | cs.CV | 2026-12-24 |
-| 4 | [UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs](https://arxiv.org/abs/2612.40750v1) | Zihao He, Songhua Liu | cs.CV | 2026-12-24 |
-| 5 | [How Visual Encoder Features Shape Interpretations of Ambiguous Figures](https://arxiv.org/abs/2612.40730v1) | Junfei Lin, Jiehui Qian | cs.AI | 2026-12-24 |
-| 6 | [Beyond Ranking: How Score Spacing Shapes Visual Token Pruning](https://arxiv.org/abs/2612.40712v1) | Wujie Sun, Can Wang, Defang Chen | cs.CV | 2026-12-24 |
-| 7 | [Compact and Unified Feed-Forward 4D Gaussian Splatting](https://arxiv.org/abs/2612.40687v1) | Minseo Lee, Joonhyuk Park, Byeonghyeon Lee et al. | cs.CV | 2026-12-24 |
-| 8 | [EQ-ICS: Efficient and High-Quality Training-Free In-Context Segmentation](https://arxiv.org/abs/2612.40684v1) | Chaofan Ma, Jiale Cao, Jin Xie et al. | cs.CV | 2026-12-24 |
-| 9 | [RiceNet: An Ensemble-Based Deep Learning Framework with Grad-CAM for Explainable Rice Variant Identification](https://arxiv.org/abs/2612.40656v1) | Md. Nawab Yousuf Ali, Golam Sorwar, Fahad Ahammed et al. | cs.CV | 2026-12-24 |
-| 10 | [Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model](https://arxiv.org/abs/2612.40652v1) | Jipu Li, Shan Tian, Marco Diana et al. | cs.CV | 2026-12-24 |
-| 11 | [IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning](https://arxiv.org/abs/2612.40651v1) | Saurav Dosi, Itay Kadosh, Yu Xiang | cs.RO | 2026-12-24 |
-| 12 | [Baseline Selection and Scoring Rules Affect Measured Gains in Spatial Crop Evaluation](https://arxiv.org/abs/2612.40812v1) | Xizhe Zhang, Fan Shi, Mianzhao Wang et al. | cs.CV | 2026-12-24 |
-| 13 | [Reference-guided Video Camouflaged Object Detection](https://arxiv.org/abs/2612.40792v1) | Xin Zhang, Keren Fu, Qijun Zhao | cs.CV | 2026-12-24 |
-| 14 | [Polarized Prior Guided Diffusion Model for Underwater Image Restoration](https://arxiv.org/abs/2612.40681v1) | Jiqing Zhang, Yudong Li, Guangyao Ju et al. | cs.CV | 2026-12-24 |
-| 15 | [PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction](https://arxiv.org/abs/2612.40650v1) | Jing Ou, Zidong Cao, Liaoyuan Fan et al. | cs.CV | 2026-12-24 |
+| 1 | [RGBX-SR: RGB-Guided Intrinsic Super-Resolution](https://arxiv.org/abs/2612.41449v1) | George Z. Wei, Michael Fischer, Krishna Kumar Singh et al. | cs.CV | 2026-12-24 |
+| 2 | [Discriminative Flow Matching: A Teacher-Guided Feature Regularize](https://arxiv.org/abs/2612.41405v1) | Om Govind Jha, Manoj Bamniya, Ayon Borthakur | cs.CV | 2026-12-24 |
+| 3 | [Disease Foundation](https://arxiv.org/abs/2612.41372v1) | Pedro R. A. S. Bassi, Szymon Płotka, Wenxuan Li et al. | cs.CV | 2026-12-24 |
+| 4 | [Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation](https://arxiv.org/abs/2612.41358v1) | Gilhan Park, Tae-Young Kim, SuBeen Lee et al. | cs.CV | 2026-12-24 |
+| 5 | [Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions](https://arxiv.org/abs/2612.41457v1) | Shengqiong Wu, Michael Ying Yang, Long Chen et al. | cs.CV | 2026-12-24 |
+| 6 | [One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://arxiv.org/abs/2612.41456v1) | Yiran Guan, Cheng Wang, Yuhan Liu et al. | cs.CV | 2026-12-24 |
+| 7 | [WorldShop: Training-Free Scene Editing for Interactive World Models](https://arxiv.org/abs/2612.41455v1) | Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag | cs.CV | 2026-12-24 |
+| 8 | [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454v1) | Ying Wu, Boxuan Dong, Heshuai Li et al. | cs.RO | 2026-12-24 |
+| 9 | [StreamFork: Ultra-Fast Parallel Streaming Video Reasoning](https://arxiv.org/abs/2612.41453v1) | You Qin, Bobo Li, Roger Zimmermann et al. | cs.CV | 2026-12-24 |
+| 10 | [Strongly Language-Centric Causal World Models](https://arxiv.org/abs/2612.41447v1) | Shengqu Cai, Jiuhai Chen, Zhiyang Xu et al. | cs.CV | 2026-12-24 |
+| 11 | [PixRenderer: VAE-Free Streaming Generative Reference Rendering](https://arxiv.org/abs/2612.41443v1) | Guian Fang, Dongyue Lu, Shengju Qian et al. | cs.CV | 2026-12-24 |
+| 12 | [Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?](https://arxiv.org/abs/2612.41441v1) | Wei Cao, Hao Zhang, Jiapeng Tang et al. | cs.CV | 2026-12-24 |
+| 13 | [VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?](https://arxiv.org/abs/2612.41416v1) | Tafheem Ul Islam Malik, Iram Naseer, Tajamul Ashraf et al. | cs.CV | 2026-12-24 |
+| 14 | [GeoPlan: Geometric Foundation Model as a Planner](https://arxiv.org/abs/2612.41410v1) | Zanming Huang, Zixun Huang, Cho-Ying Wu et al. | cs.CV | 2026-12-24 |
+| 15 | [DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos](https://arxiv.org/abs/2612.41409v1) | Shengrong Gu, Peiyan Guan, Yequan Bie et al. | cs.CV | 2026-12-24 |
 
 
 <!-- PAPERS_END -->
@@ -143,11 +141,14 @@ No manual curation needed. GitHub Actions fetches, summarizes, and categorizes n
 TRENDING TOPICS (Last 24 Hours)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-  ███████████████████ RAG (19)
-  ███ agentic (3)
-  ██ multi-agent (2)
-  █ persistent homology (1)
-  █ feature extraction (1)
+  ████████████ RAG (12)
+  █ multi-agent (1)
+  █ context engineering (1)
+  █ tool use (1)
+  █ agentic (1)
+  █ multi-objective optimization (1)
+  █ NSGA (1)
+  █ Pareto (1)
 
   Total papers scanned: 50
 ```
@@ -316,10 +317,10 @@ ai-research-radar/
 <!-- STATS_START -->
 
 ```
-Papers Scanned:     15641
+Papers Scanned:     15691
 Categories:         6
-Unique Authors:     230
-Trending Topics:    5
+Unique Authors:     345
+Trending Topics:    8
 Weekly Digests:     (auto-generated Mondays)
 ```
 
