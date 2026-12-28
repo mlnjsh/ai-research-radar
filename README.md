@@ -163,15 +163,15 @@ TRENDING TOPICS (Last 24 Hours)
 
 <!-- DIGEST_START -->
 
-**Week of 2026-12-21** | 250 papers scanned
+**Week of 2026-12-28** | 250 papers scanned
 
-1. [Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation](https://arxiv.org/abs/2612.25038v1)
-2. [RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation](https://arxiv.org/abs/2612.28436v1)
-3. [BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching](https://arxiv.org/abs/2612.22935v1)
-4. [From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo](https://arxiv.org/abs/2612.22933v1)
-5. [OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy](https://arxiv.org/abs/2612.25136v1)
+1. [MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution](https://arxiv.org/abs/2612.41428v1)
+2. [DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation](https://arxiv.org/abs/2612.35449v1)
+3. [Intellect-4](https://arxiv.org/abs/2612.35428v1)
+4. [CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication](https://arxiv.org/abs/2612.37560v1)
+5. [Learning Efficient Linguistic Protocols for Agent Communication](https://arxiv.org/abs/2612.39676v1)
 
-**[View full digest and archives](archive/week-2026-12-21.md)**
+**[View full digest and archives](archive/week-2026-12-28.md)**
 
 <!-- DIGEST_END -->
 
